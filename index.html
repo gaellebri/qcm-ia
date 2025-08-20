@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QCM - Intelligence Artificielle | Session 1</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🤖%3C/text%3E%3C/svg%3E">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header avec gradient -->
+    <header class="header">
+        <h1>QCM - Démystifier l'IA</h1>
+        <p>TD Intelligence Artificielle - Session 1</p>
+    </header>
+
+    <!-- Container principal -->
+    <div class="container">
+        <!-- Carte de connexion -->
+        <div class="card" id="login-card">
+            <h2>Identification</h2>
+            <p>Veuillez vous identifier pour commencer le QCM.</p>
+            <p class="mb-3"><small>⏱️ Durée : 15 minutes | 📝 30 questions | ✅ Une seule tentative autorisée</small></p>
+            
+            <form class="login-form" onsubmit="handleLogin(event)">
+                <div class="form-group">
+                    <label for="nom">Nom *</label>
+                    <input 
+                        type="text" 
+                        id="nom" 
+                        name="nom" 
+                        required 
+                        placeholder="Votre nom"
+                        autocomplete="family-name"
+                    >
+                </div>
+                
+                <div class="form-group">
+                    <label for="prenom">Prénom *</label>
+                    <input 
+                        type="text" 
+                        id="prenom" 
+                        name="prenom" 
+                        required 
+                        placeholder="Votre prénom"
+                        autocomplete="given-name"
+                    >
+                </div>
+                
+                <div class="form-group">
+                    <label for="groupe">Groupe TD *</label>
+                    <input 
+                        type="text" 
+                        id="groupe" 
+                        name="groupe" 
+                        required 
+                        placeholder="Ex: TD1, TD2..."
+                        autocomplete="off"
+                    >
+                </div>
+                
+                <button type="submit" class="btn btn-primary">
+                    Commencer le QCM
+                </button>
+            </form>
+        </div>
+
+        <!-- Instructions -->
+        <div class="card">
+            <h3>📋 Instructions</h3>
+            <ul>
+                <li>Le QCM contient <strong>30 questions</strong> sur les concepts fondamentaux de l'IA</li>
+                <li>Vous disposez de <strong>15 minutes</strong> pour répondre à toutes les questions</li>
+                <li>Les questions apparaissent <strong>une par une</strong> dans un ordre aléatoire</li>
+                <li>Après validation, vous verrez immédiatement si votre réponse est correcte avec une explication</li>
+                <li>Vous ne pouvez <strong>pas revenir</strong> sur une question validée</li>
+                <li>Une seule tentative est autorisée par personne</li>
+                <li>Vos résultats seront automatiquement enregistrés</li>
+            </ul>
+        </div>
+
+        <!-- Informations sur les niveaux de difficulté -->
+        <div class="card">
+            <h3>🎯 Niveaux de difficulté</h3>
+            <div class="d-flex gap-2 align-center">
+                <span class="difficulty Facile">Facile</span>
+                <span>10 questions - Concepts de base</span>
+            </div>
+            <div class="d-flex gap-2 align-center mt-3">
+                <span class="difficulty Moyen">Moyen</span>
+                <span>10 questions - Compréhension approfondie</span>
+            </div>
+            <div class="d-flex gap-2 align-center mt-3">
+                <span class="difficulty Difficile">Difficile</span>
+                <span>10 questions - Analyse et application</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer style="text-align: center; padding: 20px; opacity: 0.7; margin-top: auto;">
+        <p> Gaëlle Briantais | 2025 | Cheffe de Projet IA & Automatisation | Consultante en Transformation Digitale & Formatrice IA. <p> 
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,414 @@
+{
+ "questions": [
+   {
+     "id": 1,
+     "difficulty": "Facile",
+     "question": "Qui est considéré comme l'inventeur du terme 'Intelligence Artificielle' ?",
+     "type": "qcm",
+     "options": [
+       "Alan Turing",
+       "John McCarthy",
+       "Yann LeCun",
+       "Garry Kasparov"
+     ],
+     "correct": 1,
+     "explanation": "John McCarthy a inventé le terme 'Intelligence Artificielle' lors de la conférence de Dartmouth en 1956."
+   },
+   {
+     "id": 2,
+     "difficulty": "Moyen",
+     "question": "Qu'est-ce qu'un 'token' dans le contexte de l'IA ?",
+     "type": "qcm",
+     "options": [
+       "Une monnaie virtuelle pour payer l'IA",
+       "Un mot de passe pour accéder à l'IA",
+       "La plus petite unité de texte significative (mot, chiffre, ponctuation)",
+       "Un jeton de validation"
+     ],
+     "correct": 2,
+     "explanation": "Un token est la plus petite unité de texte que l'IA traite, comme un mot, un chiffre ou un signe de ponctuation."
+   },
+   {
+     "id": 3,
+     "difficulty": "Facile",
+     "question": "En quelle année Deep Blue a-t-il battu Garry Kasparov aux échecs ?",
+     "type": "qcm",
+     "options": [
+       "1995",
+       "1997",
+       "2000",
+       "2011"
+     ],
+     "correct": 1,
+     "explanation": "Deep Blue d'IBM a battu le champion du monde d'échecs Garry Kasparov en 1997, marquant une étape majeure."
+   },
+   {
+     "id": 4,
+     "difficulty": "Difficile",
+     "question": "Quelle est la différence fondamentale entre l'IA faible et l'IA forte ?",
+     "type": "qcm",
+     "options": [
+       "L'IA faible est moins puissante en calcul",
+       "L'IA faible est spécialisée dans une tâche, l'IA forte aurait une intelligence de niveau humain",
+       "L'IA forte utilise plus d'électricité",
+       "L'IA faible ne peut pas apprendre"
+     ],
+     "correct": 1,
+     "explanation": "L'IA faible excelle dans une tâche spécifique (comme jouer aux échecs), tandis que l'IA forte (hypothétique) posséderait une intelligence générale comme un humain."
+   },
+   {
+     "id": 5,
+     "difficulty": "Moyen",
+     "question": "Le Machine Learning permet aux systèmes d'apprendre à partir de données. Qu'est-ce qui caractérise spécifiquement le Deep Learning par rapport au Machine Learning classique ?",
+     "type": "qcm",
+     "options": [
+       "Il utilise moins de données",
+       "Il emploie des réseaux de neurones artificiels multicouches",
+       "Il est plus rapide à entraîner",
+       "Il ne nécessite pas d'algorithmes"
+     ],
+     "correct": 1,
+     "explanation": "Le Deep Learning est un sous-domaine du Machine Learning qui se distingue par l'utilisation de réseaux de neurones artificiels profonds, avec de multiples couches cachées permettant d'extraire des caractéristiques complexes des données."
+   },
+   {
+     "id": 6,
+     "difficulty": "Facile",
+     "question": "L'IA générative peut créer du contenu original.",
+     "type": "vrai-faux",
+     "options": [
+       "Vrai",
+       "Faux"
+     ],
+     "correct": 0,
+     "explanation": "L'IA générative est capable de créer du contenu nouveau et original (texte, images, musique) à partir des données d'entraînement."
+   },
+   {
+     "id": 7,
+     "difficulty": "Difficile",
+     "question": "Combien de grammes de CO2 génère approximativement une requête ChatGPT ?",
+     "type": "qcm",
+     "options": [
+       "0,2g",
+       "1,5g",
+       "2,9g",
+       "5,8g"
+     ],
+     "correct": 2,
+     "explanation": "Une requête ChatGPT consomme environ 2,9g de CO2, contre seulement 0,2g pour une recherche Google traditionnelle."
+   },
+   {
+     "id": 8,
+     "difficulty": "Moyen",
+     "question": "Dans le contexte de l'IA, qu'est-ce qu'un 'pattern' ?",
+     "type": "qcm",
+     "options": [
+       "Un modèle de programmation",
+       "Un motif ou schéma récurrent dans les données",
+       "Un type d'algorithme",
+       "Une erreur système"
+     ],
+     "correct": 1,
+     "explanation": "Un pattern est un motif, une structure ou un schéma récurrent que l'IA identifie dans les données. C'est en détectant ces patterns que l'IA peut faire des prédictions et généraliser à partir des exemples qu'elle a appris."
+   },
+   {
+     "id": 9,
+     "difficulty": "Facile",
+     "question": "Quel chatbot pionnier a été créé dans les années 1960 ?",
+     "type": "qcm",
+     "options": [
+       "ChatGPT",
+       "ELIZA",
+       "Siri",
+       "Watson"
+     ],
+     "correct": 1,
+     "explanation": "ELIZA fut l'un des premiers chatbots, créé dans les années 1960, marquant les débuts de l'IA conversationnelle."
+   },
+   {
+     "id": 10,
+     "difficulty": "Moyen",
+     "question": "Qu'est-ce qu'un 'prompt' ?",
+     "type": "qcm",
+     "options": [
+       "Un rappel automatique",
+       "Une instruction ou question donnée à l'IA pour guider sa réponse",
+       "Un message d'erreur",
+       "Un type d'algorithme"
+     ],
+     "correct": 1,
+     "explanation": "Un prompt est une instruction ou question donnée à un modèle d'IA générative pour le guider dans la création de sa réponse."
+   },
+   {
+     "id": 11,
+     "difficulty": "Difficile",
+     "question": "Quel type de biais survient lorsque les données d'entraînement ne sont pas représentatives de la population réelle ?",
+     "type": "qcm",
+     "options": [
+       "Biais culturel",
+       "Biais de confirmation",
+       "Biais de sélection",
+       "Biais linguistique"
+     ],
+     "correct": 2,
+     "explanation": "Le biais de sélection survient quand les données utilisées pour entraîner l'IA ne représentent pas correctement la population ou les situations réelles."
+   },
+   {
+     "id": 12,
+     "difficulty": "Facile",
+     "question": "L'IA comprend vraiment le sens de ce qu'elle produit.",
+     "type": "vrai-faux",
+     "options": [
+       "Vrai",
+       "Faux"
+     ],
+     "correct": 1,
+     "explanation": "L'IA manipule des symboles et des probabilités sans conscience, intention, ni véritable compréhension du monde réel."
+   },
+   {
+     "id": 13,
+     "difficulty": "Difficile",
+     "question": "Quel concept décrit la capacité de l'IA à produire des informations fausses mais plausibles ?",
+     "type": "qcm",
+     "options": [
+       "Biais algorithmique",
+       "Hallucination",
+       "Erreur de calcul",
+       "Bug système"
+     ],
+     "correct": 1,
+     "explanation": "L'hallucination en IA désigne la génération d'informations qui semblent cohérentes et plausibles mais qui sont factuellement incorrectes, inventées par le modèle."
+   },
+   {
+     "id": 14,
+     "difficulty": "Facile",
+     "question": "Qu'est-ce que l'apprentissage automatique permet à l'IA de faire ?",
+     "type": "qcm",
+     "options": [
+       "Mémoriser toutes les données",
+       "Détecter des schémas et s'améliorer avec l'expérience",
+       "Fonctionner sans électricité",
+       "Remplacer complètement l'humain"
+     ],
+     "correct": 1,
+     "explanation": "L'apprentissage automatique permet à l'IA de détecter des patterns dans les données, faire des prédictions et affiner ses performances sans programmation explicite de chaque cas."
+   },
+   {
+     "id": 15,
+     "difficulty": "Difficile",
+     "question": "Dans quel contexte utilise-t-on la technique du 'Few-Shot Prompting' ?",
+     "type": "qcm",
+     "options": [
+       "Pour économiser des tokens",
+       "Pour fournir quelques exemples montrant le style de réponse attendu",
+       "Pour limiter la longueur des réponses",
+       "Pour accélérer le traitement"
+     ],
+     "correct": 1,
+     "explanation": "Le Few-Shot Prompting consiste à fournir quelques exemples de paires 'input-output' dans le prompt pour montrer à l'IA le style, le format ou le type de réponse attendue."
+   },
+   {
+     "id": 16,
+     "difficulty": "Moyen",
+     "question": "Quel est le 'carburant' de l'IA ?",
+     "type": "qcm",
+     "options": [
+       "L'électricité",
+       "Les algorithmes",
+       "Les données",
+       "Les processeurs"
+     ],
+     "correct": 2,
+     "explanation": "Les données constituent le carburant essentiel de l'IA. C'est à partir de vastes ensembles de données structurées et non structurées que les modèles d'apprentissage automatique extraient des patterns et affinent leurs prédictions."
+   },
+   {
+     "id": 17,
+     "difficulty": "Facile",
+     "question": "Citez un exemple d'IA générative pour créer des images :",
+     "type": "qcm",
+     "options": [
+       "Excel",
+       "DALL-E",
+       "Google",
+       "Outlook"
+     ],
+     "correct": 1,
+     "explanation": "DALL-E (ainsi que Midjourney et Stable Diffusion) est une IA générative spécialisée dans la création d'images."
+   },
+   {
+     "id": 18,
+     "difficulty": "Difficile",
+     "question": "Qu'est-ce que le 'Chain-of-Thought Prompting' ?",
+     "type": "qcm",
+     "options": [
+       "Enchaîner plusieurs prompts rapidement",
+       "Demander à l'IA de détailler son raisonnement étape par étape",
+       "Créer une chaîne de commandes",
+       "Lier plusieurs IA ensemble"
+     ],
+     "correct": 1,
+     "explanation": "Cette technique demande à l'IA d'expliquer son raisonnement étape par étape, améliorant la logique et la précision des réponses complexes."
+   },
+   {
+     "id": 19,
+     "difficulty": "Moyen",
+     "question": "Il faut toujours mentionner quand un contenu est 'assisté par IA'.",
+     "type": "vrai-faux",
+     "options": [
+       "Vrai",
+       "Faux"
+     ],
+     "correct": 0,
+     "explanation": "La transparence est l'un des 5 piliers éthiques - il faut toujours mentionner clairement que le contenu est assisté par IA."
+   },
+   {
+     "id": 20,
+     "difficulty": "Facile",
+     "question": "Qu'est-ce qu'un algorithme dans le contexte de l'IA ?",
+     "type": "qcm",
+     "options": [
+       "Un problème mathématique",
+       "Les 'recettes' que l'IA suit pour résoudre des problèmes",
+       "Un type de données",
+       "Un bug informatique"
+     ],
+     "correct": 1,
+     "explanation": "Un algorithme est une séquence d'instructions logiques et mathématiques qui définit comment l'IA traite les données, identifie des patterns et prend des décisions. C'est la logique computationnelle qui gouverne le fonctionnement du modèle."
+   },
+   {
+     "id": 21,
+     "difficulty": "Moyen",
+     "question": "Quel modèle d'OpenAI a marqué un tournant en 2020 pour les applications conversationnelles ?",
+     "type": "qcm",
+     "options": [
+       "GPT-2",
+       "GPT-3",
+       "GPT-4",
+       "DALL-E"
+     ],
+     "correct": 1,
+     "explanation": "GPT-3, lancé en 2020, a marqué un tournant pour les applications conversationnelles et créatives avec sa capacité à générer du texte cohérent."
+   },
+   {
+     "id": 22,
+     "difficulty": "Difficile",
+     "question": "Quel type d'IA est capable d'exceller dans une tâche spécifique comme jouer aux échecs ou reconnaître des visages ?",
+     "type": "qcm",
+     "options": [
+       "IA forte",
+       "IA générale",
+       "IA faible",
+       "IA universelle"
+     ],
+     "correct": 2,
+     "explanation": "L'IA faible (ou spécialisée) est conçue pour exceller dans une tâche spécifique et limitée. C'est la forme d'IA la plus répandue aujourd'hui, contrairement à l'IA forte qui reste hypothétique."
+   },
+   {
+     "id": 23,
+     "difficulty": "Facile",
+     "question": "ChatGPT a été lancé en 2022.",
+     "type": "vrai-faux",
+     "options": [
+       "Vrai",
+       "Faux"
+     ],
+     "correct": 0,
+     "explanation": "ChatGPT a été lancé fin 2022, propulsant l'IA conversationnelle au premier plan."
+   },
+   {
+     "id": 24,
+     "difficulty": "Moyen",
+     "question": "Qu'est-ce que l'apprentissage dans le contexte de l'IA ?",
+     "type": "qcm",
+     "options": [
+       "La formation des utilisateurs",
+       "La capacité de l'IA à s'améliorer avec l'expérience",
+       "Les cours en ligne sur l'IA",
+       "La mémorisation de données"
+     ],
+     "correct": 1,
+     "explanation": "L'apprentissage est la capacité de l'IA à détecter des schémas, faire des prédictions et affiner ses performances grâce aux données."
+   },
+   {
+     "id": 25,
+     "difficulty": "Difficile",
+     "question": "Comment fonctionne fondamentalement l'IA générative ?",
+     "type": "qcm",
+     "options": [
+       "Elle copie des textes existants",
+       "Elle comprend profondément le monde",
+       "Elle prédit la suite la plus probable d'une séquence",
+       "Elle a une conscience propre"
+     ],
+     "correct": 2,
+     "explanation": "L'IA générative fonctionne comme un moteur de prédiction sophistiqué, devinant la suite la plus probable (mot, pixel, note) d'une séquence."
+   },
+   {
+     "id": 26,
+     "difficulty": "Moyen",
+     "question": "Quelle famille d'IA est spécialisée dans l'interprétation et l'extraction d'informations à partir de données complexes ?",
+     "type": "qcm",
+     "options": [
+       "IA générative",
+       "IA d'analyse",
+       "IA d'automatisation",
+       "IA conversationnelle"
+     ],
+     "correct": 1,
+     "explanation": "L'IA d'analyse est spécialisée dans la compréhension et la prédiction, capable de reconnaître des motifs, d'extraire des informations et de faire des prédictions basées sur des ensembles de données complexes."
+   },
+   {
+     "id": 27,
+     "difficulty": "Moyen",
+     "question": "D'après le schéma des compétences de Krause, quelle aptitude permet d'évaluer la fiabilité des réponses générées par l'IA ?",
+     "type": "qcm",
+     "options": [
+       "Conception de requêtes",
+       "Pensée critique",
+       "Communication",
+       "Créativité"
+     ],
+     "correct": 1,
+     "explanation": "La pensée critique est la compétence qui permet d'évaluer et remettre en question les réponses de l'IA, en vérifiant leur pertinence, leur exactitude et en identifiant les potentielles erreurs ou biais."
+   },
+   {
+     "id": 28,
+     "difficulty": "Difficile",
+     "question": "Selon l'étude de Krause (2025), combien de compétences essentielles sont identifiées pour utiliser l'IA générative ?",
+     "type": "qcm",
+     "options": [
+       "10",
+       "12",
+       "14",
+       "16"
+     ],
+     "correct": 2,
+     "explanation": "L'étude de Krause et al. (2025) identifie 14 compétences essentielles pour les étudiants utilisant l'IA générative."
+   },
+   {
+     "id": 29,
+     "difficulty": "Facile",
+     "question": "L'IA peut garantir une factualité à 100%.",
+     "type": "vrai-faux",
+     "options": [
+       "Vrai",
+       "Faux"
+     ],
+     "correct": 1,
+     "explanation": "L'IA ne peut pas garantir une factualité à 100% et présente un risque 'd'hallucinations' (génération d'informations fausses)."
+   },
+   {
+     "id": 30,
+     "difficulty": "Moyen",
+     "question": "Comment s'appelle la méthode fondamentale pour créer des prompts efficaces ?",
+     "type": "qcm",
+     "options": [
+       "La méthode SMART",
+       "La méthode PARC",
+       "La méthode SWOT",
+       "La méthode AGILE"
+     ],
+     "correct": 1,
+     "explanation": "La méthode P.A.R.C (Personna, Action, Résultat, Contexte) est l'approche structurée présentée dans le cours pour formuler des prompts clairs et obtenir des réponses pertinentes de l'IA."
+   }
+ ]
+}
